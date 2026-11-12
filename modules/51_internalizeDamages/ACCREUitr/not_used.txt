@@ -27,6 +27,6 @@ pm_damageIso,input,questionnaire
 pm_damageGrowthRateIso,input,questionnaire
 pm_sccIneq,input,questionnaire
 pm_ies,input,questionnaire
-cm_startyear,paramter,???
+cm_startyear,parameter,???
 pm_prtp,parameter,???
 pm_damageMarginal,parameter,???

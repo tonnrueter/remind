@@ -5,10 +5,10 @@
 # |  REMIND License Exception, version 1.0 (see LICENSE file).
 # |  Contact: remind@pik-potsdam.de
 name,type,reason
-pm_SolNonInfes,paramter,???
+pm_SolNonInfes,parameter,???
 pm_interpolWeight_ttot_tall,parameter,???
 pm_tall_2_ttot,parameter,???
 cm_adaLim,constant,???
 vm_cesIO,variable,???
-pm_damageNonSLR,paramter,???
+pm_damageNonSLR,parameter,???
 pm_damageSLR,parameter,???
