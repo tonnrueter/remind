@@ -790,7 +790,7 @@ parameter
 parameter
   cm_SCCstartyear	"[51_internalizeDamages] year where SCC starts to be endogenized as carbon tax"
 ;
-  cm_SCCstartyear = -1;	!! def = -1 !! regexp = -1|20|[0-9](0:5)
+  cm_SCCstartyear = -1;	!! def = -1 !! regexp = -1|20[0-9](0|5)
 *' * (-1): use cm_startyear
 *' * (any year >= cm_startyear): SCC is applied from this year on
 *'
