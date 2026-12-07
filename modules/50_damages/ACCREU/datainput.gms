@@ -6,6 +6,13 @@
 *** |  Contact: remind@pik-potsdam.de
 *** SOF .modules/50_damages/ACCREU/datainput.gms
 
+*** check for input files that are not shipped with the REMIND input data
+$if not exist "./modules/50_damages/ACCREU/input/nonSLR_Kaj_REMIND_damage_coefs.inc" $abort "Missing ACCREU input file ./modules/50_damages/ACCREU/input/nonSLR_Kaj_REMIND_damage_coefs.inc. ACCREU coefficient files are not part of the REMIND input data yet and have to be provided manually."
+$if not exist "./modules/50_damages/ACCREU/input/labor_Kaj_REMIND_benefits_coefs.inc" $abort "Missing ACCREU input file ./modules/50_damages/ACCREU/input/labor_Kaj_REMIND_benefits_coefs.inc. ACCREU coefficient files are not part of the REMIND input data yet and have to be provided manually."
+$if not exist "./modules/50_damages/ACCREU/input/SLR_Kaj_REMIND_damage_coefs.inc" $abort "Missing ACCREU input file ./modules/50_damages/ACCREU/input/SLR_Kaj_REMIND_damage_coefs.inc. ACCREU coefficient files are not part of the REMIND input data yet and have to be provided manually."
+$if not exist "./modules/50_damages/ACCREU/input/Kaj_REMIND_mortality_cold_coefs_lin.inc" $abort "Missing ACCREU input file ./modules/50_damages/ACCREU/input/Kaj_REMIND_mortality_cold_coefs_lin.inc. ACCREU coefficient files are not part of the REMIND input data yet and have to be provided manually."
+$if not exist "./modules/50_damages/ACCREU/input/Kaj_REMIND_mortality_heat_coefs_quad.inc" $abort "Missing ACCREU input file ./modules/50_damages/ACCREU/input/Kaj_REMIND_mortality_heat_coefs_quad.inc. ACCREU coefficient files are not part of the REMIND input data yet and have to be provided manually."
+
 p50_damageFuncCoef0(regi) = 0;
 p50_damageFuncCoef1(regi) = 0;
 p50_damageFuncCoef2(regi) = 0;
