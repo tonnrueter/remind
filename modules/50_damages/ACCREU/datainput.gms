@@ -96,6 +96,7 @@ p50_mortalityHeatCoef1(regi)=p50_mortalityHeatCoefs(regi,"b1");
 p50_SLRdamage(tall,regi) = 0;
 pm_damageNonSLR(tall,regi) = 0;
 pm_damageSLR(tall,regi) = 0;
+pm_SLRdamageMarginal(tall,regi) = 0;
 pm_laborBenefit(tall,regi) = 0;
 
 pm_damage(tall,regi) = 0;

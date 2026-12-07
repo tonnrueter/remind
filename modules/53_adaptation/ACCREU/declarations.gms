@@ -37,7 +37,9 @@ vm_damageFactorAdapt(tall,all_regi)	"damage factor after adaptation"
 equations
 q53_adapt(ttot,all_regi)	"calculates final damage factor after adaptation"
 q53_adaptNonSLR(ttot,all_regi)	"adaptation cost function for non-SLR damages"
+$ifthen.cm_SLR %cm_SLR% == "on"
 q53_adaptSLR(ttot,all_regi)	"adaptation cost function for SLR damages"
+$endif.cm_SLR
 ;
 
 *** EOF ./modules/53_adaptation/ACCREU/declarations.gms
