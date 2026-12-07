@@ -8,7 +8,7 @@
 
 * satisfy dependencies
 *$ifi not %damages% == 'KWLike' abort "module internalizeDamages=KWlikeItr requires module damages=KWLike";
-$ifi not %cm_magicc_temperatureImpulseResponse% == 'on' abort "module internalizeDamages=KWlikeItr requires cm_magicc_temperatureImpulseResponse=on";
+$ifi not %cm_magicc_temperatureImpulseResponse% == 'on' abort "module internalizeDamages=KW_SEitr requires cm_magicc_temperatureImpulseResponse=on";
 
 p51_SCCies(regi) = pm_ies(regi);
 $ifthen not "%cm_SCCies%" == "off"

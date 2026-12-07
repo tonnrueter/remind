@@ -7,8 +7,8 @@
 *** SOF ./modules/51_internalizeDamages/KWlikeItrCPnash/datainput.gms
 
 * satisfy dependencies
-$ifi not %damages% == 'KWLike' abort "module internalizeDamages=KWlikeItrCPreg requires module damages=KWLike";
-$ifi not %cm_magicc_temperatureImpulseResponse% == 'on' abort "module internalizeDamages=KWlikeItrCPreg requires cm_magicc_temperatureImpulseResponse=on";
+$ifi not %damages% == 'KWLike' abort "module internalizeDamages=KWlikeItrCPnash requires module damages=KWLike";
+$ifi not %cm_magicc_temperatureImpulseResponse% == 'on' abort "module internalizeDamages=KWlikeItrCPnash requires cm_magicc_temperatureImpulseResponse=on";
 
 p51_SCCies(regi) = pm_ies(regi);
 $ifthen not "%cm_SCCies%" == "off"
