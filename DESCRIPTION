@@ -61,7 +61,7 @@ Imports:
     readr,
     readxl,
     remind2 (>= 2.9.0),
-    remindClimateAssessment (>= 0.2.0),
+    remindClimateAssessment (>= 1.0.0),
     renv (>= 1.1.1),
     reshape2,
     reticulate,

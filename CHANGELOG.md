@@ -37,6 +37,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   `51_internalizeDamages/ACCREUitr` and the new module `53_adaptation` (`off`, `ACCREU`) with switches `adaptation`, `cm_SLR`, `cm_mortality`, `cm_adaCostExogenous`, `cm_adaLim`,
   `cm_SCCies`, `cm_SCCprtp` and `path_gdx_adaptationCosts`. The ACCREU coefficient files are not part of the input data yet and have to be provided manually 
   [[#2553](https://github.com/remindmodel/remind/pull/2553)]
+- **15_climate** `magicc7_ar6`: with `cm_SLR = on`, sea level rise and its impulse response are taken from MAGICC during the iterations.
+  This needs `cfg$climate_assessment_output_variables_file_iteration` pointing to a file that includes `Sea Level Rise`,
+  and an SLR-capable MAGICC binary
+  [[#2553](https://github.com/remindmodel/remind/pull/2553)]
 - **tests** Add smoke test for Python climate assessment environment
     [[2532]](https://github.com/remindmodel/remind/pull/2532)
 - **scripts** Introduce new optional argument to compare scenario scripts ``validationConfig`` to enable plotting validation thresholds from piamValidation directly
