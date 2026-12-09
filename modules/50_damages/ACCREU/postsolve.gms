@@ -35,7 +35,7 @@ $endif.cm_SLR
 
 *** mortality impacts - they are always calculated but only enter the welfare equation through the parameter pm_mortalityDamage (as well as the SCC) if the switch cm_mortality is "on"
 p50_mortality(tall,regi)$(tall.val ge 2020 and tall.val le 2200) = 
-	(p50_mortalityHeatCoef0(regi)+p50_mortalityColdCoef0(regi)) + (p50_mortalityHeatCoef1(regi)*(pm_globalMeanTemperature(tall)-1.1)**2+p50_mortalityColdCoef1(regi)*(pm_globalMeanTemperature(tall)-1.1));
+	(p50_mortalityHeatCoef0(regi)+p50_mortalityColdCoef0(regi)) + (p50_mortalityHeatCoef1(regi)*power(pm_globalMeanTemperature(tall)-1.1,2)+p50_mortalityColdCoef1(regi)*(pm_globalMeanTemperature(tall)-1.1));
 p50_mortalityMarginal(tall,regi)$(tall.val ge 2020 and tall.val le 2300) = 
 	(p50_mortalityHeatCoef1(regi)*2*(pm_globalMeanTemperature(tall)-1.1)+p50_mortalityColdCoef1(regi));
 
